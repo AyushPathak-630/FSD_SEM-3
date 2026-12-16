@@ -1,0 +1,11 @@
+{
+  "name": "experiment-5-node-crud-routes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js GET, POST, PUT, and DELETE routes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
